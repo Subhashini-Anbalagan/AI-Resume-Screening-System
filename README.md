@@ -87,13 +87,13 @@ The AI Resume Screening System streamlines the recruitment process by automatica
 ### Clone Repository
 
 ```bash
-git clone https://github.com/Subhashini-Anbalagan/AI-Resume-Screening-System.git
+git clone https://github.com/Subhashini-Anbalagan/ai-resume-screening-system.git
 ```
 
 ### Navigate to Project
 
 ```bash
-cd AI-Resume-Screening-System
+cd ai-resume-screening-system
 ```
 
 ### Run Backend
@@ -106,7 +106,7 @@ mvn spring-boot:run
 ### Run Frontend
 
 ```bash
-cd react-frontend
+cd resume-frontend
 npm install
 npm start
 ```
